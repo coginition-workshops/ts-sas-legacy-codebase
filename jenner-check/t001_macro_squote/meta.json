@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_macro_squote",
+  "source_file": "Macro/squote.sas",
+  "source_blob_sha": "76c47026a1ddbc48c81461647a7590bd205ce555",
+  "source_commit": "8a51b0ba4a8d26e6dc481659bdc7bdfdfb52308e",
+  "tier": "real_data",
+  "notes": "Verbatim %squote macro body (wraps a value in single quotes, doubling embedded apostrophes via tranwrd). Caller derived from the macro's own Usage block; descriptive header comment relocated above the %macro line so the macro name and its parameter list are adjacent."
+}
