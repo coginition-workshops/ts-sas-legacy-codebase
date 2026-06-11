@@ -1,0 +1,8 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: empty value -> ''
+NOTE: literal text -> 'foo'
+NOTE: resolved macro variable -> 'bar'
+NOTE: embedded apostrophe (doubled, balanced) -> 'P.J. O''Briens'
+NOTE: Option OBS changed to 100.
